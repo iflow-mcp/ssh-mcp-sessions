@@ -1,5 +1,5 @@
 {
-  "name": "ssh-mcp-sessions",
+  "name": "@iflow-mcp/ssh-mcp-sessions",
   "license": "MIT",
   "version": "1.0.17",
   "description": "An MCP tool to manage persistent ssh connections to a collection of hosts enabling remote development, deployment, and information gathering.",
